@@ -115,17 +115,19 @@
     "venue": "Zenodo",
     "year": 2026,
     "status": "preprint",
-    "doi": "10.5281/zenodo.18892746",
-    "preprint_url": "https://doi.org/10.5281/zenodo.18892746",
+    "doi": "10.5281/zenodo.24946259",
+    "preprint_url": "https://doi.org/10.5281/zenodo.24946259",
     "pdf_url": "[BURAYA YAZ]",
     "abstract_en": "[BURAYA YAZ]",
     "abstract_tr": "[BURAYA YAZ]",
     "keywords": "[BURAYA YAZ]",
     "bibtex": "[BURAYA YAZ]",
-    "zenodo_url": "https://doi.org/10.5281/zenodo.18892746",
+    "zenodo_url": "https://zenodo.org/records/24946259",
     "philarchive_url": "[BURAYA YAZ]",
     "philpapers_url": "[BURAYA YAZ]",
-    "featured": false
+    "featured": false,
+    "status_note_en": "Version 3 · updated Zenodo preprint",
+    "status_note_tr": "Sürüm 3 · güncellenmiş Zenodo ön baskısı"
   },
   {
     "id": "recall-suspended-philosophy-2026",
