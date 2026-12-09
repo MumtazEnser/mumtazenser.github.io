@@ -65,7 +65,8 @@
     const meta = el("p","paper-meta",paper.venue + " · " + paper.year + " · " + statusText(paper.status));
     const heading = el("h3","paper-title");
     const doi = doiLink(paper);
-    append(heading,doi ? a(paper.title,doi) : el("span",null,paper.title));
+    const titleTarget = url(paper.preferred_url) || doi || url(paper.preprint_url);
+    append(heading,titleTarget ? a(paper.title,titleTarget) : el("span",null,paper.title));
     append(article,meta,heading);
     const note = paper["status_note_" + lang];
     if (isKnown(note)) append(article, el("p", "paper-status-note", note));
